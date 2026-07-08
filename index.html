@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LiXiang Алматы: новости</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="topbar">
+        <div>
+          <p class="eyebrow">Алматы · электромобили · LiXiang</p>
+          <h1>Новостной мониторинг LiXiang</h1>
+        </div>
+        <button class="refresh-button" id="refreshButton" type="button">
+          <span aria-hidden="true">↻</span>
+          Обновить
+        </button>
+      </section>
+
+      <section class="summary-grid" aria-label="Сводка">
+        <article class="metric">
+          <span class="metric-label">Найдено</span>
+          <strong id="totalCount">0</strong>
+        </article>
+        <article class="metric">
+          <span class="metric-label">Про LiXiang</span>
+          <strong id="lixiangCount">0</strong>
+        </article>
+        <article class="metric">
+          <span class="metric-label">Алматы/Казахстан</span>
+          <strong id="localCount">0</strong>
+        </article>
+        <article class="metric">
+          <span class="metric-label">Обновлено</span>
+          <strong id="updatedAt">-</strong>
+        </article>
+      </section>
+
+      <section class="controls" aria-label="Фильтры новостей">
+        <label class="search-field">
+          <span>Поиск</span>
+          <input id="searchInput" type="search" placeholder="Например: зарядка, дилер, цена" />
+        </label>
+        <label class="select-field">
+          <span>Тема</span>
+          <select id="topicFilter">
+            <option value="all">Все новости</option>
+            <option value="lixiang">LiXiang / Li Auto</option>
+            <option value="local">Алматы и Казахстан</option>
+            <option value="charging">Зарядная инфраструктура</option>
+          </select>
+        </label>
+      </section>
+
+      <section class="status" id="statusBox" role="status">Загружаю свежую ленту...</section>
+      <section class="news-list" id="newsList" aria-live="polite"></section>
+    </main>
+
+    <template id="articleTemplate">
+      <article class="news-card">
+        <div class="news-card-header">
+          <span class="source"></span>
+          <time></time>
+        </div>
+        <h2></h2>
+        <p></p>
+        <div class="tags"></div>
+        <a target="_blank" rel="noreferrer">Открыть источник</a>
+      </article>
+    </template>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
