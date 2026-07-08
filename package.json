@@ -1,0 +1,12 @@
+{
+  "name": "lixiang-almaty-news",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local news collection dashboard for LiXiang electric vehicles in Almaty.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
